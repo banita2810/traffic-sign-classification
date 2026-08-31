@@ -1,0 +1,5 @@
+Test Loss     : 0.1285
+Test Accuracy : 0.9798
+Precision     : 0.9803
+Recall        : 0.9798
+F1-Score      : 0.9794
